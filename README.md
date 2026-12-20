@@ -35,6 +35,7 @@
 |:--|:--|:--|:--:|
 | [**inhayat-uz**](https://github.com/Karimov10112/inhayat-uz) · [demo](https://www.inhayat.uz) | Transplant-prep platform: patient site, staff portal, AI monitoring agent. | TypeScript | 0 |
 | [**smart-monitor**](https://github.com/Karimov10112/smart-monitor) · [demo](https://diabetmed.uz) | Diabetes monitoring SDK: risk scoring, FHIR R4, AI agent, Android app. | TypeScript | 0 |
+| [**simple-interest-calculator**](https://github.com/Karimov10112/simple-interest-calculator) | A simple interest calculator project that computes interest and total payable amount from principal, annual interest rate, and time perio… | Shell | 0 |
 | [**farangiz**](https://github.com/Karimov10112/farangiz) | Ushbu loyiha tug'ilgan kun uchun maxsus yaratilgan ikki tomonlama interaktiv saytdir: | JavaScript | 0 |
 | [**Sarvinoz**](https://github.com/Karimov10112/Sarvinoz) · [demo](https://sarvinoz-steel.vercel.app) | Yulduzlardan yasalgan interaktiv tabrik: ortga sanash → ism → so'zlar → zarrachalardan yig'iladigan surat → 3D galereya → salyut va tabri… | JavaScript | 0 |
 | [**heart-qr**](https://github.com/Karimov10112/heart-qr) · [demo](https://heart-qr-two.vercel.app) | — | HTML | 0 |
